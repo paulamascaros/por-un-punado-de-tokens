@@ -136,3 +136,23 @@ footer p { margin: 0; }
 @media (max-width: 34rem) {
   .relato { grid-template-columns: 5rem 1fr; gap: 1rem; }
 }
+
+/* Sobre mí */
+.sobre { max-width: 34rem; margin: 0 auto; }
+.sobre .retrato { display: block; width: 9rem; height: 9rem; border-radius: 50%; object-fit: cover; margin: 1.5rem auto 0; }
+.sobre h1 {
+  font-family: var(--titulo);
+  font-weight: 400;
+  font-size: clamp(3rem, 12vw, 5.5rem);
+  line-height: 1;
+  text-align: center;
+  margin: 1rem 0 2.5rem;
+}
+.sobre h2 {
+  font-family: var(--rotulo);
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: var(--tenue);
+  margin: 2.5rem 0 0.5rem;
+}
+.sobre p { margin: 0 0 1em; }
